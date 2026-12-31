@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#130c2b"><meta name="description" content="A little New Year surprise from Ash-ion to Ri-chan."><title>My First Wish of 2027 — For Ri-chan</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="nebula"></div><div class="stars" id="skyStars"></div><div class="shooting"></div><div class="shooting second"></div><div class="mountains"></div><div class="mist"></div></div>
+<canvas id="fireworks" aria-hidden="true"></canvas>
+<main class="experience" id="experience">
+<header><div class="monogram" aria-label="Ash-ion and Ri-chan">A <span>♡</span> R</div><button class="sound" id="music" type="button" aria-label="Play background music" aria-pressed="false"><span id="musicIcon">♫</span><span id="musicLabel">Sound off</span></button></header>
+<div class="progress" aria-label="Story progress"><span class="active"></span><span></span><span></span><span></span><span></span></div>
+<section class="scene welcome active" id="scene0" aria-labelledby="welcomeTitle">
+<div class="moon-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="moon"></div><span class="spark sp1">✦</span><span class="spark sp2">✧</span><span class="spark sp3">✦</span><span class="spark sp4">✧</span><span class="planet-heart">♡</span></div>
+<div class="intro"><p class="eyebrow">A LITTLE WISH FROM ASH-ION</p><h1 id="welcomeTitle">My first wish<br><em>of 2027.</em></h1><div class="name">For Ri-chan <span>✧</span></div><p class="lead">Before we turn the page to another year, I made a little piece of magic just for you.</p></div>
+<button class="primary" data-next="1">Open your surprise <span>♡</span></button>
+<p class="footnote">Just you, me, and a sky full of stars.</p>
+</section>
+<section class="scene" id="scene1" hidden aria-labelledby="envelopeTitle">
+<p class="eyebrow">SPECIAL DELIVERY</p><h2 id="envelopeTitle">Something for <em>you.</em></h2><p class="lead">A little letter travelled through the stars to find you.</p>
+<button class="envelope" id="envelope" aria-label="Open your envelope" type="button">
+<div class="envelope-shadow"></div><div class="env-back"></div><div class="note"><span>✧</span><small>TO RI-CHAN</small><i>Happy New Year</i><small>FROM ASH-ION</small></div><div class="env-front"></div><div class="env-flap"></div><div class="seal">♡</div><span class="env-spark e1">✧</span><span class="env-spark e2">✦</span></button>
+<p class="hint" id="envHint">Tap the heart seal to open</p><div id="envelopeMessage" class="reveal-text" hidden><p>Ri-chan, the best things in life are often the little things. So I left seven little wishes for you in the sky.</p><button class="primary" data-next="2">Find your stars <span>✦</span></button></div>
+</section>
+<section class="scene constellation" id="scene2" hidden aria-labelledby="starsTitle"><p class="eyebrow">YOUR LITTLE CONSTELLATION</p><h2 id="starsTitle">Seven stars.<br><em>Seven wishes.</em></h2><p class="star-guide" id="starGuide" aria-live="polite"><span aria-hidden="true">✦</span> <span id="starGuideText">Psst… Ri-chan, tap the glowing stars! Each one holds a wish from Ash-ion.</span></p>
+<div class="star-map" id="starMap"><svg viewBox="0 0 320 250" aria-hidden="true" class="constellation-line"><path d="M160 211 L38 105 Q12 52 72 44 Q130 31 160 94 Q190 31 248 44 Q308 52 282 105 Z" /></svg></div>
+<div class="star-message" aria-live="polite"><span class="small-star">✧</span><p id="wishText">Some things are written in the stars.</p><div class="wish-progress"><div class="wish-track" aria-hidden="true"><span id="wishProgress"></span></div><small id="starCount">0 / 7 wishes discovered</small></div></div>
+<button class="primary" data-next="3" id="letterButton" disabled>Reveal your letter <span>♡</span></button></section>
+<section class="scene letter-scene" id="scene3" hidden aria-labelledby="letterTitle"><p class="eyebrow">FROM ASH-ION, WITH LOVE</p><h2 id="letterTitle">A letter for <em>Riddhi.</em></h2>
+<article class="letter"><div class="letter-top"><span>✧</span><span>JANUARY 2027</span><span>✧</span></div><p class="salutation">Dear Ri-chan,</p><div id="typedLetter" class="letter-body" aria-live="off"></div><div class="signature" id="signature" hidden>With love,<br><em>Ash-ion ♡</em></div><button class="text-button" id="skipTyping" type="button">Show full letter</button></article>
+<button class="primary" data-next="4">One last surprise <span>✦</span></button></section>
+<section class="scene finale" id="scene4" hidden aria-labelledby="finalTitle"><div class="final-orbit" aria-hidden="true"><span>✦</span><span>✧</span><span>♡</span></div><p class="eyebrow" id="finalEyebrow">THE NEXT CHAPTER</p><h2 id="finalTitle">Happy New Year,<br><em>Ri-chan!</em></h2><div class="year">2027</div>
+<div id="countdownBlock"><p class="count-caption">Until midnight in India</p><div class="countdown" aria-label="Countdown to midnight"><div><b id="days">00</b><small>DAYS</small></div><div><b id="hours">00</b><small>HRS</small></div><div><b id="minutes">00</b><small>MIN</small></div><div><b id="seconds">00</b><small>SEC</small></div></div></div>
+<p class="final-message">Of all the wishes I could make for 2027, my favourite is to see you happy.</p><p class="final-signature">— Your Ash-ion ♡</p><button class="primary" id="celebrate">Make a wish <span>✦</span></button><div class="last-love" id="lastLove" hidden aria-live="polite"><span class="love-heart" aria-hidden="true">♡</span><p>I love you, Ri-chan.</p><p class="love-always">Always will. Always.</p><div class="always-meme" id="alwaysMeme" hidden><img src="always.webp" alt="Snape Always meme" width="597" height="406"></div></div><button class="text-button" id="restart">Read it again</button></section>
+<footer><button type="button" class="back" id="back" hidden>‹ Back</button><span>MADE WITH A LITTLE MAGIC</span><span class="footer-heart">♡</span></footer>
+</main><audio id="backgroundMusic" src="aaj-kal-soft.mp3" preload="none" loop></audio>
+</body></html>
